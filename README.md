@@ -45,7 +45,7 @@ web development, specifically in AI deployment.
 
 | Project | Description | Tech |
 |---------|-------------|------|
-| [Shiftify](https://github.com/me50/KyziaPi)) | Sliding Puzzle Minigame | Python, Flask |
+| [Shiftify](https://github.com/me50/KyziaPi) | Sliding Puzzle Minigame | Python, Flask |
 | [Guessarium](https://github.com/KyziaPi/Lexis_WebApp) | Centralized word-guessing games | Programming Languages, Python, Flask |
 | [BingoBits](https://github.com/KyziaPi/BingoBits) | Command-line based BINGO game | Assembly |
 
