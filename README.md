@@ -19,7 +19,7 @@ web development, specifically in AI deployment.
 
 - 🎓 Studying B.S. Computer Science at Angeles University Foundation
 - 💻 Currently learning 
-- 🌱 Building my first machine learning model, an EfficientNet-B3 based Refractive Error Classification model.
+- 🌱 Building the AI deployment web app of a Refractive Status Classification model that utilizes the ResNet50 architecture.
 - ⚡ Fun fact: I am a mother of 2 dogs.
 ---
 
