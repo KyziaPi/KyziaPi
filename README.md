@@ -8,7 +8,7 @@
 
 <!-- One-liner about who you are. Keep it short and genuine. -->
 I'm a 4th-year CS student at Angeles University Foundation, passionate about
-web development specialized in in AI deployment and data engineering.
+web development specialized in AI deployment and data engineering.
 
 ---
 
